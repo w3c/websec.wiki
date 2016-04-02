@@ -5,7 +5,7 @@ The review of the Hardware Security WG by W3C members has raised some interestin
 **Objective of the meeting** : 
 The meeting will target 3 objectives : (1) describe use cases for the Hardware Security Working Group among the selected fields of identity/crypto/payment , (2) identify first technical requirements (including security and privacy ones) and (3) draft first API(s) to manage corresponding use cases.
 
-**Attendees **: due to the number of seats limited to 40, attendees will be selected on the basis of their interest and potential contribution to meeting objectives. In addition the team will make sure all stakeholders of the industry are represented, including browser makers, device makers, security and privacy experts, service providers using hardware technology.
+**Attendees** : due to the number of seats limited to 40, attendees will be selected on the basis of their interest and potential contribution to meeting objectives. In addition the team will make sure all stakeholders of the industry are represented, including browser makers, device makers, security and privacy experts, service providers using hardware technology.
 Request for attendance should be sent to Virginie Galindo virginie.galindo@gemalto.com and David Rogers <david.rogers@copperhorse.co.uk>. Confirmation of attendance will be sent 2 weeks prior to the meeting.
 
 **Location of the meeting** : Meeting will be held in 
