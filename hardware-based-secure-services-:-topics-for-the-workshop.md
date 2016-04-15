@@ -4,6 +4,8 @@ This page is gathering the items that the hardware-based secure services communi
 # use case
 ## citizen identity
 in few words : be able to re-use citizen identity schemes in order to authenticate to government or citizen services. 
+european reference : eIDAS solution [http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+TA+P7-TA-2014-0282+0+DOC+XML+V0//EN]
+US reference : PIV [https://en.wikipedia.org/wiki/FIPS_201]
 
 ## hardware backed crypto
 in few words : be able to have web crypto operations running in protected environements. 
