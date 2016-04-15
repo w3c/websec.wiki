@@ -1,15 +1,34 @@
+This page is gathering the items that the hardware-based secure services community group should address during the workshop in London. this is not an agenda, but a serie of topics that must we addressed in a way or in another. 
+
 
 # use case
 ## citizen identity
+in few words : be able to re-use citizen identity schemes in order to authenticate to government or citizen services. 
+
 ## hardware backed crypto
+in few words : be able to have web crypto operations running in protected environements. 
+
 ## payment solution
+in few words : make sure the envisaged web payment solution, can get benefot of the TEE or SE based payement applications.
+
 ## transportation
+
 ## IoT
+
 ## credential management
+
+## positioning with respect to web authentication wg work
 
 # technical requirements
 
+
+
+
 # technical challenges
+## Same origin policy
+## Access ocntrol under user control
+## integration in the open web platform (despite different physical links)
+
 # security considerations
 # privacy considerations
 # ressources and biblio
