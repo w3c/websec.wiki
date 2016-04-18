@@ -4,7 +4,7 @@ The hardware-based secure services workshop will be held on the 26 and 27th of A
 * 10:00 welcome, roll call of attendees, introduction
 * 10:15 setting up objectives
 * 10:30 presentations of use cases (15' each presenter)
-featuring : morpho, DT, gemalto, cesg, ...
+featuring : morpho, DT, gemalto, cesg, HID ...
 * 12:00 wrapping up use cases and priority
 * 12:30 Lunch
 * 13:00 presentation of demo
