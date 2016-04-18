@@ -11,14 +11,15 @@ featuring : morpho, DT, gemalto, cesg, HID ...
 * 14:30 break
 * 15:00 building technical requirements (from user and service point of view)
 * 17:30 end of the day
-evening : group dinner to be organized
+evening : group dinner - to be organized
 
 **Wednesday 27th of April (9:00 to 16:30)**
 * 9:00 welcome again, where we are, objectives
 * 9:15 building security and privacy requirements (listing all possible problems and potential solutions)
 * 12:30 Lunch
-* 13:00 revisiting technical requirements
+* 13:00 revisiting technical requirements and thinking architecture
 * 15:30 wrap up (finding, next steps, editorship, milestones)
+* 16:30 end of the workshop
 
 
 
