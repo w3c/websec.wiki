@@ -1,24 +1,24 @@
 The hardware-based secure services workshop will be held on the 26 and 27th of April in London. The provisionned agenda has been set up, based on attendees contributions : 
 
-Tuesday 26th of April (10:00 to 17:30)
-10:00 welcome, roll call of attendees, introduction
-10:15 setting up objectives
-10:30 presentations of use cases (15' each presenter)
+**Tuesday 26th of April (10:00 to 17:30)**
+* 10:00 welcome, roll call of attendees, introduction
+* 10:15 setting up objectives
+* 10:30 presentations of use cases (15' each presenter)
 featuring : morpho, DT, gemalto, cesg, ...
-12:00 wrapping up use cases and priority
-12:30 Lunch
-13:00 presentation of demo
-14:30 break
-15:00 building technical requirements (from user and service point of view)
-17:30 end of the day
+* 12:00 wrapping up use cases and priority
+* 12:30 Lunch
+* 13:00 presentation of demo
+* 14:30 break
+* 15:00 building technical requirements (from user and service point of view)
+* 17:30 end of the day
 evening : group dinner to be organized
 
-Wendesday 27th of April (9:00 to 16:30)
-9:00 welcome again, where we are, objectives
-9:15 building security and privacy requirements (listing all possible problems and potential solutions)
-12:30 Lunch
-13:00 revisiting technical requirements
-15:30 wrap up (finding, next steps, editorship, milestones)
+**Wednesday 27th of April (9:00 to 16:30)**
+* 9:00 welcome again, where we are, objectives
+* 9:15 building security and privacy requirements (listing all possible problems and potential solutions)
+* 12:30 Lunch
+* 13:00 revisiting technical requirements
+* 15:30 wrap up (finding, next steps, editorship, milestones)
 
 
 
