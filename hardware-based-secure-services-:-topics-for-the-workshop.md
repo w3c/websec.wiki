@@ -22,13 +22,17 @@ in few words : make sure the envisaged web payment solution, can get benefot of 
 ## positioning with respect to web authentication wg work
 
 # technical requirements
+## presence of hardware based token in devices (SE, eSE, TEE, TPM, ...)
+## abstraction layer
+## integration into platforms (physical layers, ..)
+## existing technos (BLE, 
 
 
 
 
 # technical challenges
 ## Same origin policy
-## Access ocntrol under user control
+## Access control under user control
 ## integration in the open web platform (despite different physical links)
 
 # security considerations
