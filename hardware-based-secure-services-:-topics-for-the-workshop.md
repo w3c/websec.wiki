@@ -5,7 +5,7 @@ This page is gathering the items that the hardware-based secure services communi
 ## citizen identity
 in few words : be able to re-use citizen identity schemes in order to authenticate to government or citizen services. 
 
-european reference : eIDAS solution [http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+TA+P7-TA-2014-0282+0+DOC+XML+V0//EN]
+European reference : eIDAS solution [http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+TA+P7-TA-2014-0282+0+DOC+XML+V0//EN]
 
 US reference : PIV [https://en.wikipedia.org/wiki/FIPS_201]
 
@@ -23,10 +23,13 @@ in few words : using things services for data management
 Note : sensor API is under development in W3C
 
 ## credential management
+in few words : getting rid of password, using 2FA is a possible way to make the web more secure, another track could be to enforce protaction around password management on the web. 
 
-## positioning with respect to web authentication wg work
+# Aside : positioning with respect to web authentication wg work
+## objectif of web authentication WG
+## what overlaps, what does not
 
-# technical requirements
+# technical requirements for secure services integration
 ## presence of hardware based token in devices (SE, eSE, TEE, TPM, ...)
 ## required abstraction layer (aka, service invokation whetever in the hardware token implementing it)
 ## integration into platforms (physical layers, ..)
