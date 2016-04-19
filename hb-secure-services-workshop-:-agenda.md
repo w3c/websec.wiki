@@ -21,6 +21,8 @@ evening : group dinner - to be organized
 * 15:30 wrap up (finding, next steps, editorship, milestones)
 * 16:30 end of the workshop
 
+Note that the complete list of items that will be covered during the conversation is available here : https://github.com/w3c/websec/wiki/hardware-based-secure-services-:-topics-for-the-workshop
+
 
 
  
