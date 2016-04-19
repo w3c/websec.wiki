@@ -56,4 +56,8 @@ Workshop report is available : https://www.w3.org/2012/webcrypto/webcrypto-next-
 Workshop presentations:https://www.w3.org/2012/webcrypto/webcrypto-next-workshop/Overview.html#schedule
 
 ## 7.2 Web Security IG 
-Featres to be developped in W3C : https://www.w3.org/Security/wiki/IG/W3C_security_roadmap
+Features to be developped in W3C : https://www.w3.org/Security/wiki/IG/W3C_security_roadmap
+
+## 7.3 Hardware Security WG draft charter proposition
+Hardware security WG charter presented for W3C review https://w3c.github.io/websec/hasec-charter
+Result of the review : 24 answers (4 objections, 2 abstains)
