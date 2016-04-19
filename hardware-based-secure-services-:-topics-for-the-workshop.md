@@ -43,4 +43,14 @@ Note : sensor API is under development in W3C
 ## service provider perspective
 
 # privacy considerations
+
 # ressources and biblio
+## Web Cryptography Next Step https://www.w3.org/2012/webcrypto/webcrypto-next-workshop/report.html 
+executive summary : 
+Today on the Web, users typically use weak passwords across multiple sites, making them increasingly vulnerable to phishing and data breaches. To support high-value transactions on the Web, we must improve the security and usability of user authentication. Open standards for both two-factor authentication and the use of cryptographic material for authentication would make the Web more secure. Such secure cryptographic material is naturally stored on hardware tokens such as smartcards and USB dongles that are currently difficult to interface with Web application development.
+
+Attendees at the packed workshop spent two days discussing the future of W3C standardization in this space, reaching a number of tentative conclusions: Authentication on the Web should be standardized, Hardware tokens should be included in scope, The right level of abstraction ("box") should support a wide diversity of use-cases without bias toward any particular method.
+
+Fulfilling these conclusions is easier said than done, but the W3C has committed to making progress on these topics. A discussion for one or more Recommendation-track charters has commenced in the Web Security Interest Group. The Web Cryptography Working Group is expected to finish its current deliverables by early 2015 and will need to re-charter; the Web Application Security Working Group will also be rechartering during this timeframe.
+
+The workshop operated through a series of panel presentations, each followed by lively whole-room discussion. See https://www.w3.org/2012/webcrypto/webcrypto-next-workshop/Overview.html#schedule
