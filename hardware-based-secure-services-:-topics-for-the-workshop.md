@@ -23,11 +23,9 @@ in few words : make sure the envisaged web payment solution, can get benefot of 
 
 # technical requirements
 ## presence of hardware based token in devices (SE, eSE, TEE, TPM, ...)
-## abstraction layer
+## required abstraction layer (aka, service invokation whetever in the hardware token implementing it)
 ## integration into platforms (physical layers, ..)
-## existing technos (BLE, 
-
-
+## existing communication channels (BLE, USB)
 
 
 # technical challenges
@@ -36,5 +34,8 @@ in few words : make sure the envisaged web payment solution, can get benefot of 
 ## integration in the open web platform (despite different physical links)
 
 # security considerations
+## user perspective
+## service provider perspective
+
 # privacy considerations
 # ressources and biblio
