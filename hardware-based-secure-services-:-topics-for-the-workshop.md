@@ -25,7 +25,7 @@ Note : sensor API is under development in W3C
 ## 1.6 credential management
 in few words : getting rid of password, using 2FA is a possible way to make the web more secure, another track could be to enforce protaction around password management on the web. 
 
-# 2. Intercation with other W3C work 
+# 2. Interaction and intersection with other W3C work 
 ## 2.1 positioning with respect to web authentication wg work
 ### objectif of web authentication WG
 ### what overlaps, what does not
