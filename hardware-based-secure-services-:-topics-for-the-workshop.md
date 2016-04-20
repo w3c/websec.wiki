@@ -9,6 +9,15 @@ European reference : eIDAS solution [http://www.europarl.europa.eu/sides/getDoc.
 
 US reference : PIV [https://en.wikipedia.org/wiki/FIPS_201]
 
+As Use case of high level access, we have to consider digital signature :
+Document or transaction
+
+* JavaScript creates hash of the presented document.
+* Hash is sent to secure hardware for signature.
+* Optionally, hash made on-card
+
+The only existing solutions today are pure local (middleware + heavy client) or pure online (where key material is not under control of the user).
+
 ## 1.2 hardware backed crypto
 in few words : be able to have web crypto operations running in protected environements. 
 
