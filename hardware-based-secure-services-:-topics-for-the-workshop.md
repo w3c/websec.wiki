@@ -1,4 +1,4 @@
-This page is gathering the items that the hardware-based secure services community group should address during the workshop in London. This is not an agenda, but a serie of topics that must we addressed in a way or in another. the agenda of the workshop can be fund under https://github.com/w3c/websec/wiki/hb-secure-services-workshop-:-agenda
+This page is gathering the items that the hardware-based secure services community group should address during in a way or in another during the lifetime of the community group. This will guide the conversations during the workshop in London, for which an agenda can be found under https://github.com/w3c/websec/wiki/hb-secure-services-workshop-:-agenda
 
 
 # 1. use case
