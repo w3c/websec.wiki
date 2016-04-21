@@ -18,6 +18,9 @@ Document or transaction
 
 The only existing solutions today are pure local (middleware + heavy client) or pure online (where key material is not under control of the user).
 
+
+**S/MIME Web mail accessing the secure element**
+
 ## 1.2 hardware backed crypto
 in few words : be able to have web crypto operations running in protected environements. 
 
