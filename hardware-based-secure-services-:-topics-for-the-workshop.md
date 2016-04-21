@@ -1,5 +1,8 @@
 This page is gathering the items that the hardware-based secure services community group should address during in a way or in another during the lifetime of the community group. This will guide the conversations during the workshop in London, for which an agenda can be found under https://github.com/w3c/websec/wiki/hb-secure-services-workshop-:-agenda
 
+#0. what is a secure service ?
+How to define the security of a service ? Is it by some attacks resistance merit ? Do we need different level ? Do we leave that open to the implementers ?
+Are secure services only standard services ?
 
 # 1. use case
 ## 1.1 citizen identity
@@ -37,8 +40,7 @@ Note : sensor API is under development in W3C
 ## 1.6 credential management
 in few words : getting rid of password, using 2FA is a possible way to make the web more secure, another track could be to enforce protaction around password management on the web. 
 
-##1.7 what is a secure service ?
-How to define the security of a service ? Is it by some attacks resistance merit ? Do we need different level ? Do we leave that open to the implementers ?
+
 
 # 2. Interaction and intersection with other W3C work 
 ## 2.1 positioning with respect to web authentication wg work
