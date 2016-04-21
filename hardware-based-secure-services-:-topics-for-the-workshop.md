@@ -34,6 +34,9 @@ Note : sensor API is under development in W3C
 ## 1.6 credential management
 in few words : getting rid of password, using 2FA is a possible way to make the web more secure, another track could be to enforce protaction around password management on the web. 
 
+##1.7 what is a secure service ?
+How to define the security of a service ? Is it by some attacks resistance merit ? Do we need different level ? Do we leave that open to the implementers ?
+
 # 2. Interaction and intersection with other W3C work 
 ## 2.1 positioning with respect to web authentication wg work
 ### objectif of web authentication WG
