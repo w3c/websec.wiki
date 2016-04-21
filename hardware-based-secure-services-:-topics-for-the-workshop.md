@@ -57,7 +57,7 @@ How to define the security of a service ? Is it by some attacks resistance merit
 # 4. technical challenges
 ## Same origin policy
 ## Access control under user control
-## integration in the open web platform (despite different physical links)
+## Abstraction level for integration in the open web platform (despite different physical links)
 
 # 5. security considerations
 ## user perspective
