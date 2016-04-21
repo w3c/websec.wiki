@@ -9,7 +9,7 @@ European reference : eIDAS solution [http://www.europarl.europa.eu/sides/getDoc.
 
 US reference : PIV [https://en.wikipedia.org/wiki/FIPS_201]
 
-As Use case of high level access, we have to consider digital signature :
+As Use case of high level access, we have to consider **digital signature** :
 Document or transaction
 
 * JavaScript creates hash of the presented document.
