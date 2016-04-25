@@ -1,8 +1,17 @@
 The hardware-based secure services workshop will be held on the 26 and 27th of April in London. 
 
-**Location**: Morrison & Foerster (UK) LLP, CityPoint, One Ropemaker St, London EC2Y 9AW
+**Location** 
 
-**The provisioned agenda** has been set up, based on attendees contributions : 
+Morrison & Foerster (UK) LLP, CityPoint, One Ropemaker St, London EC2Y 9AW
+
+**Attendees  **
+confirmed attendees are representing the following companies : CESG, Copper Horse, Cryptosoft, Deutsche Telekom / T-Systems, Facebook, Gemalto, GSMA, HID Global, Microsoft, Morpho, Royal Holloway ISG, Samsung, SecureThingz, Southampton University, Trustonic, UK Ministry of Justice, University of Cambridge, University of Oxford, Visa, W3C, W3C WCAG, Worldpay, Yubico, Tyfone
+
+** IRC channel **
+All discussions will be minuted under the irc channel #hb-secure-services
+
+**Agenda** 
+A provisioned agenda has been set up, based on attendees contributions : 
 
 **Tuesday 26th of April (10:00 to 17:30)**
 * 10:00 welcome, roll call of attendees, introduction
