@@ -1,8 +1,8 @@
 The hardware-based secure services workshop will be held on the 26 and 27th of April in London. 
 
-Location: Morrison & Foerster (UK) LLP, CityPoint, One Ropemaker St, London EC2Y 9AW
+**Location**: Morrison & Foerster (UK) LLP, CityPoint, One Ropemaker St, London EC2Y 9AW
 
-The provisionned agenda has been set up, based on attendees contributions : 
+**The provisioned agenda** has been set up, based on attendees contributions : 
 
 **Tuesday 26th of April (10:00 to 17:30)**
 * 10:00 welcome, roll call of attendees, introduction
