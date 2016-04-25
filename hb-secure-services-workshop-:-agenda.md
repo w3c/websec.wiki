@@ -5,9 +5,11 @@ The hardware-based secure services workshop will be held on the 26 and 27th of A
 Morrison & Foerster (UK) LLP, CityPoint, One Ropemaker St, London EC2Y 9AW
 
 **Attendees  **
-confirmed attendees are representing the following companies : CESG, Copper Horse, Cryptosoft, Deutsche Telekom / T-Systems, Facebook, Gemalto, GSMA, HID Global, Microsoft, Morpho, Royal Holloway ISG, Samsung, SecureThingz, Southampton University, Trustonic, UK Ministry of Justice, University of Cambridge, University of Oxford, Visa, W3C, W3C WCAG, Worldpay, Yubico, Tyfone
+
+Confirmed attendees are representing the following companies : CESG, Copper Horse, Cryptosoft, Deutsche Telekom / T-Systems, Facebook, Gemalto, GSMA, HID Global, Microsoft, Morpho, Royal Holloway ISG, Samsung, SecureThingz, Southampton University, Trustonic, UK Ministry of Justice, University of Cambridge, University of Oxford, Visa, W3C, W3C WCAG, Worldpay, Yubico, Tyfone
 
 ** IRC channel **
+
 All discussions will be minuted under the irc channel #hb-secure-services
 
 **Agenda** 
