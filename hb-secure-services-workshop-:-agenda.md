@@ -13,7 +13,8 @@ Confirmed attendees are representing the following companies : CESG, Copper Hors
 All discussions will be minuted under the irc channel #hb-secure-services
 
 **Agenda** 
-A provisioned agenda has been set up, based on attendees contributions : 
+
+_A provisioned agenda has been set up, based on attendees contributions : _
 
 **Tuesday 26th of April (10:00 to 17:30)**
 * 10:00 welcome, roll call of attendees, introduction
