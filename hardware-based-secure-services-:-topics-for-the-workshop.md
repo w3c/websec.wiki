@@ -12,6 +12,13 @@ European reference : eIDAS solution [http://www.europarl.europa.eu/sides/getDoc.
 
 US reference : PIV [https://en.wikipedia.org/wiki/FIPS_201]
 
+
+
+## 1.1 bis S/MIME Web mail accessing the secure element**
+
+## 1.2 hardware backed crypto
+in few words : be able to have web crypto operations running in protected environements. 
+
 As Use case of high level access, we have to consider **digital signature** :
 Document or transaction
 
@@ -21,11 +28,6 @@ Document or transaction
 
 The only existing solutions today are pure local (middleware + heavy client) or pure online (where key material is not under control of the user).
 
-
-**S/MIME Web mail accessing the secure element**
-
-## 1.2 hardware backed crypto
-in few words : be able to have web crypto operations running in protected environements. 
 
 ## 1.3 payment solution
 in few words : make sure the envisaged web payment solution, can get benefit of the TEE or SE based payement applications.
