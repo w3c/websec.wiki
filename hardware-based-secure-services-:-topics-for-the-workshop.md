@@ -3,6 +3,7 @@ This page is gathering the items that the hardware-based secure services communi
 #0. what is a secure service ?
 How to define the security of a service ? Is it by some attacks resistance merit ? Do we need different level ? Do we leave that open to the implementers ?
 Are secure services only standard services ?
+Can we create an attestation representing the security 'journey' of the service, specially when it combines platform, hardware token, and software pieces ?
 
 # 1. use case
 ## 1.1 citizen identity
