@@ -6,7 +6,12 @@ Are secure services only standard services ?
 Can we create an attestation representing the security 'journey' of the service, specially when it combines platform, hardware token, and software pieces ?
 
 # 1. use case
-## 1.1 citizen identity
+
+## 1.1 technology elected during the workshop from informal vote
+secure credential
+transaction confirmation
+
+## 1.X citizen identity
 in few words : be able to re-use citizen identity schemes in order to authenticate to government or citizen services. 
 
 European reference : eIDAS solution [http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+TA+P7-TA-2014-0282+0+DOC+XML+V0//EN]
@@ -15,9 +20,9 @@ US reference : PIV [https://en.wikipedia.org/wiki/FIPS_201]
 
 
 
-## 1.1 bis S/MIME Web mail accessing the secure element**
+## 1.X bis S/MIME Web mail accessing the secure element**
 
-## 1.2 hardware backed crypto
+## 1.X hardware backed crypto
 in few words : be able to have web crypto operations running in protected environements. 
 
 As Use case of high level access, we have to consider **digital signature** :
@@ -30,17 +35,17 @@ Document or transaction
 The only existing solutions today are pure local (middleware + heavy client) or pure online (where key material is not under control of the user).
 
 
-## 1.3 payment solution
+## 1.X payment solution
 in few words : make sure the envisaged web payment solution, can get benefit of the TEE or SE based payement applications.
 
-## 1.4 transportation
+## 1.X transportation
 in few words : reusing an identity built for mobility, to enter multi-modal services
 
-## 1.5 IoT
+## 1.X IoT
 in few words : using things services for data management
 Note : sensor API is under development in W3C
 
-## 1.6 credential management
+## 1.X credential management
 in few words : getting rid of password, using 2FA is a possible way to make the web more secure, another track could be to enforce protaction around password management on the web. 
 
 
