@@ -80,3 +80,7 @@ Features to be developped in W3C : https://www.w3.org/Security/wiki/IG/W3C_secur
 ## 7.3 Hardware Security WG draft charter proposition
 Hardware security WG charter presented for W3C review https://w3c.github.io/websec/hasec-charter
 Result of the review : 24 answers (4 objections, 2 abstains)
+
+## 7.4 GlobalPlatform Web API to access to SE
+Is under public review http://globalplatform.github.io/WebApis-for-SE/doc/.  
+
