@@ -8,7 +8,9 @@ Can we create an attestation representing the security 'journey' of the service,
 # 1. use case
 
 ## 1.1 technology elected during the workshop from informal vote
+
 secure credential
+
 transaction confirmation
 
 ## 1.X citizen identity
