@@ -69,6 +69,10 @@ in few words : getting rid of password, using 2FA is a possible way to make the 
 
 # 6. privacy considerations
 
+#6.bis accessibility considerations
+Some security measures may not be adapted to people with disabilities (fingerprint, consent tap, ...), interaction might be adapted and/or described (to avoid frictions, bad usage and social pressure). 
+
+
 # 7. ressources and biblio
 ## 7.1 Web Cryptography Next Step  
 Workshop report is available : https://www.w3.org/2012/webcrypto/webcrypto-next-workshop/report.html 
