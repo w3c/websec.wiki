@@ -22,6 +22,7 @@ The group decided to focus on two specific technology pieces, generating beta AP
 2.	Secure Credential Storage
  
 Feature 1: Transaction Confirmation
+
 This feature allows a web application to trigger a user confirmation based on a secure user interface, including a specific message such as “do you want to digitally sign this transaction?”. It would also allow the request of security information about the context of execution. 
 Suggested code and a flow are in draft and available here: https://github.com/w3c/websec/blob/gh-pages/hb-secure-services/etherpad-04-26-27.md 
 
@@ -33,6 +34,7 @@ This feature allows the generation, usage and administration of a credential suc
 Editor: To be agreed
  
 **Liaison with other W3C work and groups**
+
 Liaison is expected with the following W3C groups:
 Web Authentication WG, Web Payment WG, Web Crypto WG, Web App Sec WG, 
  
@@ -41,17 +43,29 @@ Web Authentication WG, Web Payment WG, Web Crypto WG, Web App Sec WG,
 The following is an initial set of technical and security requirements, applying to both features:
 
 •	Virtualize the credentials available in hardware, being agnostic in terms of the technology used (e.g. secure chip, TEE, with any physical link supported).
+
 •	Let the user choose the credentials in hardware based technology he/she wants to use.
+
 •	Give clear security indication to the service provider and to the user (i.e. generate an indication of the security level across a large set of components in the stack which help to store, execute and present a transaction).
+
 •	Allow the browser to qualify the security context for operation execution and display, and keep the information consistent and safe.
+
 •	Re-use existing technology e.g. token access control, Same Origin Policy (SOP), Content Security Policy (CSP) etc.
+
 •	Prevent any re-use of bearer tokens, replay attacks, all major state-of-the-art software attacks, time-stamp (if used) abuse, semantic attack etc. 
+
 •	Request user consent for service requests relying on hardware based technology owned by the user, permit user control over usage/non-usage, including the ability to change that decision at any time.
+
 •	Credential handling should support a chain of trust (i.e. be able to manage delegation of trust, between user, representative and issuer).
+
 •	Credentials should have a set of information associated easing lifecycle management and authorisations (but not limited to the X.509 certificate model).
+
 •	Manage errors gracefully such as denying domain access, user not permitting access, invalid keys (validation, black list, etc.), network latency, etc. 
+
 •	Take into account accessibility practices, for example making sure the security context is explicitly available to assistive tools without compromising security.
+
 •	Preserve the user/service provider confidentiality.
+
 •	Allow service provider customisation (to integrate branding/contextual aspects).
  
 **Technical Challenges** 
@@ -59,7 +73,9 @@ The following is an initial set of technical and security requirements, applying
 Some technical challenges are obviously associated with the capability to offer secure services to web developers. These result in a set of requirements as follows: 
 
 •        Ensure the browser can reliably obtain execution and storage security information. 
+
 •        Ensure the integration from the browser to the hardware based technology is available. This will be an industry effort to make sure lower layers are implemented; for more details see GlobalPlatform on Web API to access secure element: http://globalplatform.github.io/WebApis-for-SE/doc/
+
 •         Design a security model compatible with the SOP.
  
 **Some Immediate Actions**
@@ -70,6 +86,7 @@ Some technical challenges are obviously associated with the capability to offer 
  
  
 **Complete minutes **
+
 Minutes of the meeting can be found at: 
 First day https://www.w3.org/2016/04/26-hb-secure-services-minutes.html
 Second day : https://www.w3.org/2016/04/27-hb-secure-services-minutes.html 
