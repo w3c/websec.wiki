@@ -1,4 +1,6 @@
-_The Hardware Based Secure Services Community Group met on the 26th and 27th of April at Morrison & Foerster’s offices in London. 30 people representing 15 companies and universities were present as outlined in the list below. For the two days of the workshop, the group discussed the opportunity for browsers to integrate secure services offered by hardware technology (such as secure elements and trusted execution environments (TEEs)). The discussion covered the use cases, technical constraints, the user perspective and potential technical solutions. _
+
+The Hardware Based Secure Services Community Group met on the 26th and 27th of April at Morrison & Foerster’s offices in London. 30 people representing 15 companies and universities were present representing Trustonic, Samsung, CESG, Tyfone, G&D, Morpho, HID, Microsoft, Facebook, Copper Horse Solution, universities of Oxford, Cambridge, Royal Holloway, Southampton, Visa, Yubiko, Deutch Telekom, gemalto, NokNokLabs … . For the two days of the workshop, the group discussed the opportunity for browsers to integrate secure services offered by hardware technology (such as secure elements and trusted execution environments (TEEs)). The discussion covered the use cases, technical constraints, the user perspective and potential technical solutions. 
+
  
 **Summary of findings:**
  
