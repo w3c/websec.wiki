@@ -3,6 +3,7 @@ _The Hardware Based Secure Services Community Group met on the 26th and 27th of 
 **Summary of findings:**
  
 **Use cases**
+
 The increasing demand from service providers and users to have more guarantees and indication with respect to the security associated with services is a clear trend. The following use cases were listed as having a particular strong expectation in that area:
 (1)    Authentication for the secure management of webmail, web services and VPNs in corporations or in governments,
 (2)    Improving security and usability in online citizen services by reducing password usage (replaced by cryptographic tokens) and improving the trust in user input and output (thanks to trusted UI), 
@@ -15,6 +16,7 @@ In addition it was discussed that many hardware based technology and devices wer
 This technology will assist the open web platform in retaining its leading position, by offering similar functionalities, especially while the security expectation from users and service providers is increasing. It will also serve to bolster web platform security in its own right.
  
 **Identifying Specific Features**
+
 The group decided to focus on two specific technology pieces, generating beta APIs. Both features would support the use cases outlined above. These were:
 1.	Transaction Confirmation API
 2.	Secure Credential Storage
@@ -32,10 +34,10 @@ Editor: To be agreed
  
 **Liaison with other W3C work and groups**
 Liaison is expected with the following W3C groups:
-
 Web Authentication WG, Web Payment WG, Web Crypto WG, Web App Sec WG, 
  
 **Initial Requirements**
+
 The following is an initial set of technical and security requirements, applying to both features:
 
 •	Virtualize the credentials available in hardware, being agnostic in terms of the technology used (e.g. secure chip, TEE, with any physical link supported).
@@ -53,13 +55,15 @@ The following is an initial set of technical and security requirements, applying
 •	Allow service provider customisation (to integrate branding/contextual aspects).
  
 **Technical Challenges** 
+
 Some technical challenges are obviously associated with the capability to offer secure services to web developers. These result in a set of requirements as follows: 
 
 •        Ensure the browser can reliably obtain execution and storage security information. 
 •        Ensure the integration from the browser to the hardware based technology is available. This will be an industry effort to make sure lower layers are implemented; for more details see GlobalPlatform on Web API to access secure element: http://globalplatform.github.io/WebApis-for-SE/doc/
 •         Design a security model compatible with the SOP.
  
-Some Immediate Actions
+**Some Immediate Actions**
+
 1.	In order to progress on the delivery of relevant features, the attendees of the workshop are invited to test the idea of those features with their partner/customers/teams (All)
 2.	Having a technical draft eases conversations, editors should draft an API which envisages services, parameters and code examples, to be reviewed in 3 weeks (Editors)
 3.	The community group hosting that conversation needs to continue on a regular basis and attendees need to get on board. A doodle for bi-weekly call will be sent (Chairs)
